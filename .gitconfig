@@ -1,0 +1,35 @@
+[user]
+  name = mushin
+  email = mushin@example.com
+  signingkey = ~/.ssh/id_ed25519
+
+[commit]
+  gpgsign = true
+
+[init]
+  defaultBranch = main
+
+[alias]
+  s = status
+  l = log --oneline --graph
+  ll = log --oneline --graph --all
+  co = checkout
+  br = branch
+  ci = commit
+  st = stash
+  unstage = reset HEAD --
+  last = log -1 HEAD
+  dev = log --all --graph --oneline --decorate
+
+[core]
+  editor = nvim
+  autocrlf = input
+  pager = delta
+
+[interactive]
+  diffFilter = delta --color-only
+
+[delta]
+  navigate = true
+  side-by-side = true
+  line-numbers = true
